@@ -9,3 +9,8 @@ or example, healthier patients are less likely to utilize the healthcare system 
 
 
 This argument is almost always plausible when working with EHR data (e.g., compliant patients, patients with good insurance, and patients with more severe disease tend to have less missing data).    
+
+
+
+Impute techniques   
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5144587/   
